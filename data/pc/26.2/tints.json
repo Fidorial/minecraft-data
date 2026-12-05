@@ -100,7 +100,7 @@
         "keys": [
           "sulfur_caves"
         ],
-        "color": -5527985
+        "color": 11249231
       }
     ]
   },
@@ -164,7 +164,6 @@
           "sparse_jungle",
           "stony_peaks",
           "stony_shore",
-          "sulfur_caves",
           "sunflower_plains",
           "taiga",
           "the_end",
@@ -311,12 +310,6 @@
       },
       {
         "keys": [
-          "sulfur_caves"
-        ],
-        "color": -13320311
-      },
-      {
-        "keys": [
           "swamp"
         ],
         "color": -10388636
@@ -326,6 +319,12 @@
           "warm_ocean"
         ],
         "color": -12331538
+      },
+      {
+        "keys": [
+          "sulfur_caves"
+        ],
+        "color": 3456905
       }
     ]
   },

@@ -269,14 +269,14 @@
     "name": "waypointTransmitRange",
     "resource": "minecraft:waypoint_transmit_range",
     "min": 0.0,
-    "max": 6.0E7,
+    "max": 60000000.0,
     "default": 0.0
   },
   {
     "name": "waypointReceiveRange",
     "resource": "minecraft:waypoint_receive_range",
     "min": 0.0,
-    "max": 6.0E7,
+    "max": 60000000.0,
     "default": 0.0
   }
 ]

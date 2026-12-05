@@ -144,6 +144,7 @@
       - container
       - block_state
       - bees
+      - sulfur_cube_content
       - lock
       - container_loot
       - break_sound
@@ -165,7 +166,7 @@
       - cow/sound_variant
       - chicken/variant
       - chicken/sound_variant
-      - zomie_nautilus/variant
+      - zombie_nautilus/variant
       - frog/variant
       - horse/variant
       - painting/variant
@@ -252,7 +253,7 @@
          if repair_cost: varint
          if creative_slot_lock: void
          if enchantment_glint_override: bool
-         if intangible_projectile: void
+         if intangible_projectile: anonymousNbt
          if blocks_attacks:
             blockDelaySeconds: f32
             disableCooldownScale: f32
@@ -291,7 +292,7 @@
             sound: ItemSoundHolder
             makes_particles: bool
             effects: ItemConsumeEffect[]varint
-         if use_remainder: Slot
+         if use_remainder: ItemStackTemplate
          if use_cooldown:
             seconds: f32
             cooldownGroup?: string
@@ -375,9 +376,9 @@
          if map_post_processing: varint
          if potion_duration_scale: f32
          if charged_projectiles:
-            projectiles: Slot[]varint
+            projectiles: ItemStackTemplate[]varint
          if bundle_contents:
-            contents: Slot[]varint
+            contents: ItemStackTemplate[]varint
          if potion_contents:
             # True if this potion has an ID in the potion registry--it has the default effects associated with the potion type.
             potionId?: varint
@@ -445,7 +446,7 @@
             # The ID of the items in the item registry.
             decorations: varint[]varint
          if container:
-            contents: Slot[]varint
+            contents: ["array", { "countType": "varint", "type": ["option", "ItemStackTemplate"] }]
          if block_state:
             properties: []varint
                name: string
@@ -456,6 +457,7 @@
                nbtData: anonymousNbt
                ticksInHive: varint
                minTicksInHive: varint
+         if sulfur_cube_content: ItemStackTemplate
          if lock: anonymousNbt
          if container_loot: anonymousNbt
          if break_sound: ItemSoundHolder
@@ -686,6 +688,16 @@
             removeComponents: []$removedComponentCount
                type: SlotComponentType
 
+   # Intentionally id-first, unlike the count-first Slot above — vanilla has both codecs.
+   ItemStackTemplate:
+      itemId: varint
+      itemCount: varint
+      addedComponentCount: varint
+      removedComponentCount: varint
+      components: SlotComponent[]$addedComponentCount
+      removeComponents: []$removedComponentCount
+         type: SlotComponentType
+
    HashedSlot:
       itemId: varint
       itemCount: varint
@@ -905,6 +917,13 @@
          - block
          - block_marker
          - bubble
+         - sulfur_bubbles
+         - noxious_gas
+         - noxious_gas_cloud
+         - geyser
+         - geyser_base
+         - geyser_poof
+         - geyser_plume
          - cloud
          - copper_fire_flame
          - crit
@@ -1018,6 +1037,7 @@
          - trial_omen
          - block_crumble
          - firefly
+         - sulfur_cube_goo
       ## ## Tips for reviewing particle data (as of 1.20.5)
       ## Inside the registry code, each particle can have an associated "options" type and
       ## each options type can add additional data to be encoded.
@@ -1035,20 +1055,14 @@
       data: type ?
          if block or block_marker or falling_dust or dust_pillar or block_crumble: varint
          if dust:
-            red: f32
-            green: f32
-            blue: f32
+            color: i32
             scale: f32
          if dust_color_transition:
-            fromRed: f32
-            fromGreen: f32
-            fromBlue: f32
+            fromColor: i32
+            toColor: i32
             scale: f32
-            toRed: f32
-            toGreen: f32
-            toBlue: f32
          if entity_effect: i32
-         if item: Slot
+         if item: ItemStackTemplate
          if sculk_charge: f32
          if shriek: varint
          if vibration:
@@ -1063,7 +1077,8 @@
             ticks: varint
          if trail:
             target: vec3f64
-            color: u8
+            color: i32
+            duration: varint
          if tinted_leaves: i32
          if firefly: void
          if dragon_breath:
@@ -1072,6 +1087,11 @@
             color: i32
             power: f32
          if flash: i32
+         if geyser or geyser_plume:
+            waterBlocks: i32
+         if geyser_base or geyser_poof:
+            waterBlocks: i32
+            burstImpulseBase: f32
    ingredient: Slot[]varint
    position: [
       "bitfield",
@@ -1977,7 +1997,7 @@
             source: SlotDisplay
             component: SlotComponentType
          if item: varint
-         if item_stack: Slot
+         if item_stack: ItemStackTemplate
          if tag: string
          if dyed_slot_demo:
             dye: SlotDisplay
@@ -2490,7 +2510,9 @@
       pitch: f32
    # MC: ClientboundOpenBookPacket
    packet_open_book:
-      hand: varint
+      hand: varint =>
+         - main_hand
+         - off_hand
    # MC: ClientboundOpenScreenPacket
    packet_open_window:
       windowId: varint
@@ -2847,10 +2869,8 @@
       _: mode ?
          if add or change:
             name: anonymousNbt
-            flags: ["bitflags", { 
-               "type": "u8", 
-               "flags": ["friendly_fire", "see_friendly_invisible"] 
-            }]
+            prefix: anonymousNbt
+            suffix: anonymousNbt
             nameTagVisibility: varint =>
                - always
                - never
@@ -2861,9 +2881,11 @@
                - never
                - push_other_teams
                - push_own_team
-            formatting: varint
-            prefix: anonymousNbt
-            suffix: anonymousNbt
+            formatting?: varint
+            flags: ["bitflags", { 
+               "type": "u8", 
+               "flags": ["friendly_fire", "see_friendly_invisible"] 
+            }]
          default: void
       players: mode ?
          if add or join or leave: string[]varint
@@ -2957,8 +2979,12 @@
       x: f64
       y: f64
       z: f64
-      yaw: i8
-      pitch: i8
+      dx: f64
+      dy: f64
+      dz: f64
+      yaw: f32
+      pitch: f32
+      flags: PositionUpdateRelatives
       onGround: bool
    # MC: ClientboundTestInstanceBlockStatusPacket
    packet_test_instance_block_status:
@@ -2982,7 +3008,7 @@
             displayData?:
                title: anonymousNbt
                description: anonymousNbt
-               icon: Slot
+               icon: ItemStackTemplate
                frameType: varint
                flags: ["bitfield", [
                   { "name": "unused", "size": 29, "signed": false },
@@ -3030,9 +3056,13 @@
             - generic.luck
             - generic.max_absorption
             - generic.max_health
+            - mining_efficiency
+            - movement_efficiency
             - generic.movement_speed
+            - oxygen_bonus
             - generic.safe_fall_distance
             - generic.scale
+            - sneaking_speed
             - zombie.spawn_reinforcements
             - generic.step_height
             - submerged_mining_speed
@@ -3626,13 +3656,13 @@
    packet_entity_action:
       entityId: varint
       actionId: varint =>
-         - leave_bed
+         - stop_sleeping
          - start_sprinting
          - stop_sprinting
-         - start_horse_jump
-         - stop_horse_jump
-         - open_vehicle_inventory
-         - start_elytra_flying
+         - start_riding_jump
+         - stop_riding_jump
+         - open_inventory
+         - start_fall_flying
       jumpBoost: varint
    # MC: ServerboundPlayerInputPacket
    # previously: packet_steer_vehicle
@@ -3743,12 +3773,15 @@
       text2: string
       text3: string
       text4: string
-   # MC: ServerboundSpectateEntityPacket
-   packet_spectate_entity:
-      entityId: varint
+   # MC: ServerboundSpectatorActionPacket
+   # entityId uses vanilla's OPTIONAL_VAR_INT sentinel encoding: raw varint, 0 = absent, n = entity id (n - 1).
+   packet_spectator_action:
+      entityId: optvarint
    # MC: ServerboundSwingPacket
    packet_arm_animation:
-      hand: varint
+      hand: varint =>
+         - main_hand
+         - off_hand
    # MC: ServerboundTeleportToEntityPacket
    packet_spectate:
       target: UUID
@@ -3765,7 +3798,9 @@
          errorMessage?: anonymousNbt
    # MC: ServerboundUseItemOnPacket
    packet_block_place:
-      hand: varint
+      hand: varint =>
+         - main_hand
+         - off_hand
       location: position
       direction: varint
       cursorX: f32
@@ -3776,7 +3811,9 @@
       sequence: varint
    # MC: ServerboundUseItemPacket
    packet_use_item:
-      hand: varint
+      hand: varint =>
+         - main_hand
+         - off_hand
       sequence: varint
       rotation: vec2f
 
@@ -3845,7 +3882,7 @@
       - update_structure_block
       - set_test_block
       - update_sign
-      - spectate_entity
+      - spectator_action
       - arm_animation
       - spectate
       - test_instance_block_action
@@ -3915,7 +3952,7 @@
          if update_structure_block: packet_update_structure_block
          if set_test_block: packet_set_test_block
          if update_sign: packet_update_sign
-         if spectate_entity: packet_spectate_entity
+         if spectator_action: packet_spectator_action
          if arm_animation: packet_arm_animation
          if spectate: packet_spectate
          if test_instance_block_action: packet_test_instance_block_action

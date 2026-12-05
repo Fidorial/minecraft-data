@@ -2,6 +2,7 @@
   "title": "enchantments",
   "type": "array",
   "uniqueItems": true,
+  "uniqueItemProperties": ["id"],
   "items": {
     "title": "enchantment",
     "type": "object",
@@ -70,11 +71,24 @@
         "description": "The category of enchantable items",
         "type": "string"
       },
+      "supportedItems": {
+        "description": "The items this enchantment can be applied to",
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "pattern": "\\S+"
+        }
+      },
       "weight": {
         "description": "Weight of the rarity of the enchantment",
         "type": "integer",
         "minimum": 1,
         "maximum": 10
+      },
+      "rarity": {
+        "description": "The rarity name for the enchantment's weight, written only for the weights 10, 5, 2 and 1",
+        "enum": ["common", "uncommon", "rare", "very_rare"]
       },
       "tradeable": {
         "description": "Can this enchantment be traded",
