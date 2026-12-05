@@ -1,0 +1,73 @@
+{
+  "title": "lightProperties",
+  "type": "array",
+  "uniqueItems": true,
+  "uniqueItemProperties": ["id", "name", "minStateId"],
+  "items": {
+    "title": "lightProperty",
+    "type": "object",
+    "properties": {
+      "id": {
+        "description": "The unique identifier for a block",
+        "type": "integer",
+        "minimum": 0
+      },
+      "name": {
+        "description": "The name of a block",
+        "type": "string",
+        "pattern": "\\S+"
+      },
+      "minStateId": {
+        "description": "Minimum state id",
+        "type": "integer",
+        "minimum": 0
+      },
+      "emitLight": {
+        "description": "Light emitted by the block: a single level shared by every state, or one level per state starting at minStateId",
+        "oneOf": [
+          {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 15
+          },
+          {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 15
+            }
+          }
+        ]
+      },
+      "filterLight": {
+        "description": "Light filtered by the block: a single level shared by every state, or one level per state starting at minStateId",
+        "oneOf": [
+          {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 15
+          },
+          {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 15
+            }
+          }
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "minStateId",
+      "emitLight",
+      "filterLight"
+    ],
+    "additionalProperties": false
+  }
+}

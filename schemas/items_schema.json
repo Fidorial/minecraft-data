@@ -1,7 +1,7 @@
 {
   "title": "items",
   "type": "array",
-  "uniqueItems": true,
+  "uniqueItemProperties": ["name"],
   "items" : {
     "title": "item",
     "type": "object",
@@ -35,15 +35,15 @@
           "type": "string"
         }
       },
-      "blockTransformer": {
-        "description": "The minecraft:block_transformer registry entry this item applies to blocks by default (Java edition)",
-        "type": "string",
-        "pattern": "\\S+"
-      },
       "maxDurability": {
         "description": "the amount of durability an item has before being damaged/used",
         "type": "integer",
         "minimum": 0
+      },
+      "blockTransformer": {
+        "description": "The block transformer this item references through its block_transformer component, as a namespaced registry id (e.g. 'minecraft:shovel')",
+        "type": "string",
+        "pattern": "\\S+"
       },
       "durability": {
         "description": "durability value for editions that specify it alongside maxDurability",
@@ -64,6 +64,10 @@
         "description": "Block state id associated with this item in some editions",
         "type": "integer",
         "minimum": 0
+      },
+      "componentBased": {
+        "description": "Whether the item is component-based, as the item registry the server sends has it (Bedrock edition)",
+        "type": "boolean"
       },
       "nbt": {
         "description": "Default NBT data associated with this item (Bedrock edition)",

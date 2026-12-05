@@ -4,7 +4,7 @@
     "name": "apple",
     "stackSize": 64,
     "displayName": "Apple",
-    "foodPoints": 4.0,
+    "foodPoints": 4,
     "saturation": 2.4,
     "effectiveQuality": 6.4,
     "saturationRatio": 0.6
@@ -14,9 +14,9 @@
     "name": "mushroom_stew",
     "stackSize": 1,
     "displayName": "Mushroom Stew",
-    "foodPoints": 6.0,
-    "saturation": 7.2000003,
-    "effectiveQuality": 13.200001,
+    "foodPoints": 6,
+    "saturation": 7.2,
+    "effectiveQuality": 13.2,
     "saturationRatio": 1.2
   },
   {
@@ -24,9 +24,9 @@
     "name": "bread",
     "stackSize": 64,
     "displayName": "Bread",
-    "foodPoints": 5.0,
-    "saturation": 6.0,
-    "effectiveQuality": 11.0,
+    "foodPoints": 5,
+    "saturation": 6,
+    "effectiveQuality": 11,
     "saturationRatio": 1.2
   },
   {
@@ -34,8 +34,8 @@
     "name": "porkchop",
     "stackSize": 64,
     "displayName": "Raw Porkchop",
-    "foodPoints": 3.0,
-    "saturation": 1.8000001,
+    "foodPoints": 3,
+    "saturation": 1.8,
     "effectiveQuality": 4.8,
     "saturationRatio": 0.6
   },
@@ -44,7 +44,7 @@
     "name": "cooked_porkchop",
     "stackSize": 64,
     "displayName": "Cooked Porkchop",
-    "foodPoints": 8.0,
+    "foodPoints": 8,
     "saturation": 12.8,
     "effectiveQuality": 20.8,
     "saturationRatio": 1.6
@@ -54,7 +54,7 @@
     "name": "golden_apple",
     "stackSize": 64,
     "displayName": "Golden Apple",
-    "foodPoints": 4.0,
+    "foodPoints": 4,
     "saturation": 9.6,
     "effectiveQuality": 13.6,
     "saturationRatio": 2.4
@@ -64,57 +64,17 @@
     "name": "enchanted_golden_apple",
     "stackSize": 64,
     "displayName": "Enchanted Golden Apple",
-    "foodPoints": 4.0,
+    "foodPoints": 4,
     "saturation": 9.6,
     "effectiveQuality": 13.6,
     "saturationRatio": 2.4
-  },
-  {
-    "id": 1159,
-    "name": "pufferfish_bucket",
-    "stackSize": 1,
-    "displayName": "Bucket of Pufferfish",
-    "foodPoints": 1.0,
-    "saturation": 0.2,
-    "effectiveQuality": 1.2,
-    "saturationRatio": 0.2
-  },
-  {
-    "id": 1160,
-    "name": "salmon_bucket",
-    "stackSize": 1,
-    "displayName": "Bucket of Salmon",
-    "foodPoints": 2.0,
-    "saturation": 0.4,
-    "effectiveQuality": 2.4,
-    "saturationRatio": 0.2
-  },
-  {
-    "id": 1161,
-    "name": "cod_bucket",
-    "stackSize": 1,
-    "displayName": "Bucket of Cod",
-    "foodPoints": 2.0,
-    "saturation": 0.4,
-    "effectiveQuality": 2.4,
-    "saturationRatio": 0.2
-  },
-  {
-    "id": 1162,
-    "name": "tropical_fish_bucket",
-    "stackSize": 1,
-    "displayName": "Bucket of Tropical Fish",
-    "foodPoints": 1.0,
-    "saturation": 0.2,
-    "effectiveQuality": 1.2,
-    "saturationRatio": 0.2
   },
   {
     "id": 1214,
     "name": "cod",
     "stackSize": 64,
     "displayName": "Raw Cod",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 0.4,
     "effectiveQuality": 2.4,
     "saturationRatio": 0.2
@@ -124,7 +84,7 @@
     "name": "salmon",
     "stackSize": 64,
     "displayName": "Raw Salmon",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 0.4,
     "effectiveQuality": 2.4,
     "saturationRatio": 0.2
@@ -134,7 +94,7 @@
     "name": "tropical_fish",
     "stackSize": 64,
     "displayName": "Tropical Fish",
-    "foodPoints": 1.0,
+    "foodPoints": 1,
     "saturation": 0.2,
     "effectiveQuality": 1.2,
     "saturationRatio": 0.2
@@ -144,7 +104,7 @@
     "name": "pufferfish",
     "stackSize": 64,
     "displayName": "Pufferfish",
-    "foodPoints": 1.0,
+    "foodPoints": 1,
     "saturation": 0.2,
     "effectiveQuality": 1.2,
     "saturationRatio": 0.2
@@ -154,9 +114,9 @@
     "name": "cooked_cod",
     "stackSize": 64,
     "displayName": "Cooked Cod",
-    "foodPoints": 5.0,
-    "saturation": 6.0,
-    "effectiveQuality": 11.0,
+    "foodPoints": 5,
+    "saturation": 6,
+    "effectiveQuality": 11,
     "saturationRatio": 1.2
   },
   {
@@ -164,7 +124,7 @@
     "name": "cooked_salmon",
     "stackSize": 64,
     "displayName": "Cooked Salmon",
-    "foodPoints": 6.0,
+    "foodPoints": 6,
     "saturation": 9.6,
     "effectiveQuality": 15.6,
     "saturationRatio": 1.6
@@ -174,7 +134,7 @@
     "name": "cookie",
     "stackSize": 64,
     "displayName": "Cookie",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 0.4,
     "effectiveQuality": 2.4,
     "saturationRatio": 0.2
@@ -184,7 +144,7 @@
     "name": "melon_slice",
     "stackSize": 64,
     "displayName": "Melon Slice",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 1.2,
     "effectiveQuality": 3.2,
     "saturationRatio": 0.6
@@ -194,7 +154,7 @@
     "name": "dried_kelp",
     "stackSize": 64,
     "displayName": "Dried Kelp",
-    "foodPoints": 1.0,
+    "foodPoints": 1,
     "saturation": 0.6,
     "effectiveQuality": 1.6,
     "saturationRatio": 0.6
@@ -204,8 +164,8 @@
     "name": "beef",
     "stackSize": 64,
     "displayName": "Raw Beef",
-    "foodPoints": 3.0,
-    "saturation": 1.8000001,
+    "foodPoints": 3,
+    "saturation": 1.8,
     "effectiveQuality": 4.8,
     "saturationRatio": 0.6
   },
@@ -214,7 +174,7 @@
     "name": "cooked_beef",
     "stackSize": 64,
     "displayName": "Steak",
-    "foodPoints": 8.0,
+    "foodPoints": 8,
     "saturation": 12.8,
     "effectiveQuality": 20.8,
     "saturationRatio": 1.6
@@ -224,7 +184,7 @@
     "name": "chicken",
     "stackSize": 64,
     "displayName": "Raw Chicken",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 1.2,
     "effectiveQuality": 3.2,
     "saturationRatio": 0.6
@@ -234,9 +194,9 @@
     "name": "cooked_chicken",
     "stackSize": 64,
     "displayName": "Cooked Chicken",
-    "foodPoints": 6.0,
-    "saturation": 7.2000003,
-    "effectiveQuality": 13.200001,
+    "foodPoints": 6,
+    "saturation": 7.2,
+    "effectiveQuality": 13.2,
     "saturationRatio": 1.2
   },
   {
@@ -244,7 +204,7 @@
     "name": "rotten_flesh",
     "stackSize": 64,
     "displayName": "Rotten Flesh",
-    "foodPoints": 4.0,
+    "foodPoints": 4,
     "saturation": 0.8,
     "effectiveQuality": 4.8,
     "saturationRatio": 0.2
@@ -254,7 +214,7 @@
     "name": "spider_eye",
     "stackSize": 64,
     "displayName": "Spider Eye",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 3.2,
     "effectiveQuality": 5.2,
     "saturationRatio": 1.6
@@ -264,9 +224,9 @@
     "name": "carrot",
     "stackSize": 64,
     "displayName": "Carrot",
-    "foodPoints": 3.0,
-    "saturation": 3.6000001,
-    "effectiveQuality": 6.6000004,
+    "foodPoints": 3,
+    "saturation": 3.6,
+    "effectiveQuality": 6.6,
     "saturationRatio": 1.2
   },
   {
@@ -274,7 +234,7 @@
     "name": "potato",
     "stackSize": 64,
     "displayName": "Potato",
-    "foodPoints": 1.0,
+    "foodPoints": 1,
     "saturation": 0.6,
     "effectiveQuality": 1.6,
     "saturationRatio": 0.6
@@ -284,9 +244,9 @@
     "name": "baked_potato",
     "stackSize": 64,
     "displayName": "Baked Potato",
-    "foodPoints": 5.0,
-    "saturation": 6.0,
-    "effectiveQuality": 11.0,
+    "foodPoints": 5,
+    "saturation": 6,
+    "effectiveQuality": 11,
     "saturationRatio": 1.2
   },
   {
@@ -294,7 +254,7 @@
     "name": "poisonous_potato",
     "stackSize": 64,
     "displayName": "Poisonous Potato",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 1.2,
     "effectiveQuality": 3.2,
     "saturationRatio": 0.6
@@ -304,9 +264,9 @@
     "name": "golden_carrot",
     "stackSize": 64,
     "displayName": "Golden Carrot",
-    "foodPoints": 6.0,
-    "saturation": 14.400001,
-    "effectiveQuality": 20.400002,
+    "foodPoints": 6,
+    "saturation": 14.4,
+    "effectiveQuality": 20.4,
     "saturationRatio": 2.4
   },
   {
@@ -314,7 +274,7 @@
     "name": "pumpkin_pie",
     "stackSize": 64,
     "displayName": "Pumpkin Pie",
-    "foodPoints": 8.0,
+    "foodPoints": 8,
     "saturation": 4.8,
     "effectiveQuality": 12.8,
     "saturationRatio": 0.6
@@ -324,8 +284,8 @@
     "name": "rabbit",
     "stackSize": 64,
     "displayName": "Raw Rabbit",
-    "foodPoints": 3.0,
-    "saturation": 1.8000001,
+    "foodPoints": 3,
+    "saturation": 1.8,
     "effectiveQuality": 4.8,
     "saturationRatio": 0.6
   },
@@ -334,9 +294,9 @@
     "name": "cooked_rabbit",
     "stackSize": 64,
     "displayName": "Cooked Rabbit",
-    "foodPoints": 5.0,
-    "saturation": 6.0,
-    "effectiveQuality": 11.0,
+    "foodPoints": 5,
+    "saturation": 6,
+    "effectiveQuality": 11,
     "saturationRatio": 1.2
   },
   {
@@ -344,9 +304,9 @@
     "name": "rabbit_stew",
     "stackSize": 1,
     "displayName": "Rabbit Stew",
-    "foodPoints": 10.0,
-    "saturation": 12.0,
-    "effectiveQuality": 22.0,
+    "foodPoints": 10,
+    "saturation": 12,
+    "effectiveQuality": 22,
     "saturationRatio": 1.2
   },
   {
@@ -354,7 +314,7 @@
     "name": "mutton",
     "stackSize": 64,
     "displayName": "Raw Mutton",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 1.2,
     "effectiveQuality": 3.2,
     "saturationRatio": 0.6
@@ -364,7 +324,7 @@
     "name": "cooked_mutton",
     "stackSize": 64,
     "displayName": "Cooked Mutton",
-    "foodPoints": 6.0,
+    "foodPoints": 6,
     "saturation": 9.6,
     "effectiveQuality": 15.6,
     "saturationRatio": 1.6
@@ -374,7 +334,7 @@
     "name": "chorus_fruit",
     "stackSize": 64,
     "displayName": "Chorus Fruit",
-    "foodPoints": 4.0,
+    "foodPoints": 4,
     "saturation": 2.4,
     "effectiveQuality": 6.4,
     "saturationRatio": 0.6
@@ -384,7 +344,7 @@
     "name": "beetroot",
     "stackSize": 64,
     "displayName": "Beetroot",
-    "foodPoints": 1.0,
+    "foodPoints": 1,
     "saturation": 1.2,
     "effectiveQuality": 2.2,
     "saturationRatio": 1.2
@@ -394,9 +354,9 @@
     "name": "beetroot_soup",
     "stackSize": 1,
     "displayName": "Beetroot Soup",
-    "foodPoints": 6.0,
-    "saturation": 7.2000003,
-    "effectiveQuality": 13.200001,
+    "foodPoints": 6,
+    "saturation": 7.2,
+    "effectiveQuality": 13.2,
     "saturationRatio": 1.2
   },
   {
@@ -404,9 +364,9 @@
     "name": "suspicious_stew",
     "stackSize": 1,
     "displayName": "Suspicious Stew",
-    "foodPoints": 6.0,
-    "saturation": 7.2000003,
-    "effectiveQuality": 13.200001,
+    "foodPoints": 6,
+    "saturation": 7.2,
+    "effectiveQuality": 13.2,
     "saturationRatio": 1.2
   },
   {
@@ -414,7 +374,7 @@
     "name": "sweet_berries",
     "stackSize": 64,
     "displayName": "Sweet Berries",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 0.4,
     "effectiveQuality": 2.4,
     "saturationRatio": 0.2
@@ -424,7 +384,7 @@
     "name": "glow_berries",
     "stackSize": 64,
     "displayName": "Glow Berries",
-    "foodPoints": 2.0,
+    "foodPoints": 2,
     "saturation": 0.4,
     "effectiveQuality": 2.4,
     "saturationRatio": 0.2
@@ -434,7 +394,7 @@
     "name": "honey_bottle",
     "stackSize": 16,
     "displayName": "Honey Bottle",
-    "foodPoints": 6.0,
+    "foodPoints": 6,
     "saturation": 1.2,
     "effectiveQuality": 7.2,
     "saturationRatio": 0.2
