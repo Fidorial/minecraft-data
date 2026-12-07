@@ -46,7 +46,8 @@ Most data is generated with data generators. For mcpc, data is generated with [m
 
 Avoid updating data manually unless necessary, like when specific data is not automated yet (for tips on what is and not, see doc/add-data-new-version.md). Instead, update the data generators or add new ones as needed. Since you don't have capability to make changes outside this repo, please inform the user what changes need to be made and be as detailed as possible.
 
-Note we do not currently have any automation setup to generate bedrock edition data.
+Bedrock version updates are scaffolded by `.github/workflows/bedrock-version-bump.yml`, which is
+triggered by `bedrock-protocol` with the Minecraft and protocol versions.
 
 ## Github Workflows
 
@@ -60,6 +61,9 @@ helper-bot dispatches to minecraft-data-generator so that it can run data genera
 
 .github/workflows/handle-mcpc-generator.yml ->
 .github/helper-bot/handleMcpcGeneratedArtifacts.js
+
+`.github/workflows/bedrock-version-bump.yml` runs `npm run version bedrock`, rebuilds the
+protocol files, and opens a balloon-tagged scaffold PR for the supplied version.
 
 ## Notes
 Not all data is generated. Some data (like protocol schemas) is manually curated on both pc and bedrock.
@@ -87,7 +91,8 @@ for (const version of pcVersionsOrdered) {
 
 When updating, apply minimum required changes when possible.
 
-1. Do not rename fields or packets unless their value has changed, even if they may have 'officially' changed. If their values *have* significantly changed (varint -> i32 maybe insignificant from primitive standpoint, string to number is), it maybe a good idea to rename the field or packet.
-2. Do not rename existing enums or other data, even if they were renamed in the game. You may add or remove data as is needed as this does not unnecessarily affect existing code relying on old names.
-3. Always read the information in doc/protocol.md to understand our YAML format.
-4. Try to inline types as much as possible--this includes mappers and switch statements. Don't create extra types unless they are actually re-used in multiple places, or very large to warrant seperation.
+1. Don't rename packet names, packet fields or enum values unless their semantic value has changed even if they may have been officially renamed. 
+  * Additionally, if their value's types have changed in such a way that downstream code would be affected (for example varint -> i32 maybe insignificant as it's still an integer to handle in code, whereas string to number would require code handling changes), then it maybe a good idea to rename the field or packet.
+  * Use your judgement on what makes sense; not renaming a field when a type changes means a feature flag (features.json) may be needed so that downstream clients such as mineflayer can support both new and old versions.
+2. Always read the information in doc/protocol.md to understand our YAML format.
+3. Try to inline types as much as possible--this includes mappers and switch statements. Don't create extra types unless they are actually re-used in multiple places, or very large to warrant seperation.

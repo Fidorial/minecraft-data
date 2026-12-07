@@ -86,7 +86,7 @@
     "internalId": 3,
     "name": "area_effect_cloud",
     "displayName": "Area Effect Cloud",
-    "width": 6,
+    "width": 6.0,
     "height": 0.5,
     "type": "other",
     "category": "UNKNOWN",
@@ -425,8 +425,8 @@
     "internalId": 15,
     "name": "block_display",
     "displayName": "Block Display",
-    "width": 0,
-    "height": 0,
+    "width": 0.0,
+    "height": 0.0,
     "type": "other",
     "category": "UNKNOWN",
     "metadataKeys": [
@@ -1076,8 +1076,8 @@
     "internalId": 37,
     "name": "dragon_fireball",
     "displayName": "Dragon Fireball",
-    "width": 1,
-    "height": 1,
+    "width": 1.0,
+    "height": 1.0,
     "type": "projectile",
     "category": "Projectiles",
     "metadataKeys": [
@@ -1237,8 +1237,8 @@
     "internalId": 43,
     "name": "ender_dragon",
     "displayName": "Ender Dragon",
-    "width": 16,
-    "height": 8,
+    "width": 16.0,
+    "height": 8.0,
     "type": "mob",
     "category": "Hostile mobs",
     "metadataKeys": [
@@ -1287,8 +1287,8 @@
     "internalId": 45,
     "name": "end_crystal",
     "displayName": "End Crystal",
-    "width": 2,
-    "height": 2,
+    "width": 2.0,
+    "height": 2.0,
     "type": "other",
     "category": "Hostile mobs",
     "metadataKeys": [
@@ -1443,8 +1443,8 @@
     "internalId": 52,
     "name": "fireball",
     "displayName": "Fireball",
-    "width": 1,
-    "height": 1,
+    "width": 1.0,
+    "height": 1.0,
     "type": "projectile",
     "category": "Projectiles",
     "metadataKeys": [
@@ -1579,8 +1579,8 @@
     "internalId": 57,
     "name": "ghast",
     "displayName": "Ghast",
-    "width": 4,
-    "height": 4,
+    "width": 4.0,
+    "height": 4.0,
     "type": "mob",
     "category": "Hostile mobs",
     "metadataKeys": [
@@ -1608,8 +1608,8 @@
     "internalId": 58,
     "name": "happy_ghast",
     "displayName": "Happy Ghast",
-    "width": 4,
-    "height": 4,
+    "width": 4.0,
+    "height": 4.0,
     "type": "animal",
     "category": "Passive mobs",
     "metadataKeys": [
@@ -1641,7 +1641,7 @@
     "name": "giant",
     "displayName": "Giant",
     "width": 3.6,
-    "height": 12,
+    "height": 12.0,
     "type": "hostile",
     "category": "Hostile mobs",
     "metadataKeys": [
@@ -1934,8 +1934,8 @@
     "internalId": 69,
     "name": "interaction",
     "displayName": "Interaction",
-    "width": 0,
-    "height": 0,
+    "width": 0.0,
+    "height": 0.0,
     "type": "other",
     "category": "UNKNOWN",
     "metadataKeys": [
@@ -2007,8 +2007,8 @@
     "internalId": 72,
     "name": "item_display",
     "displayName": "Item Display",
-    "width": 0,
-    "height": 0,
+    "width": 0.0,
+    "height": 0.0,
     "type": "other",
     "category": "UNKNOWN",
     "metadataKeys": [
@@ -2139,8 +2139,8 @@
     "internalId": 77,
     "name": "lightning_bolt",
     "displayName": "Lightning Bolt",
-    "width": 0,
-    "height": 0,
+    "width": 0.0,
+    "height": 0.0,
     "type": "other",
     "category": "UNKNOWN",
     "metadataKeys": [
@@ -2328,8 +2328,8 @@
     "internalId": 84,
     "name": "marker",
     "displayName": "Marker",
-    "width": 0,
-    "height": 0,
+    "width": 0.0,
+    "height": 0.0,
     "type": "other",
     "category": "UNKNOWN",
     "metadataKeys": [
@@ -3121,8 +3121,8 @@
     "internalId": 112,
     "name": "shulker",
     "displayName": "Shulker",
-    "width": 1,
-    "height": 1,
+    "width": 1.0,
+    "height": 1.0,
     "type": "mob",
     "category": "Hostile mobs",
     "metadataKeys": [
@@ -3615,7 +3615,7 @@
     "displayName": "Sulfur Cube",
     "width": 0.49,
     "height": 0.49,
-    "type": "passive",
+    "type": "mob",
     "category": "Hostile mobs",
     "metadataKeys": [
       "shared_flags",
@@ -3676,8 +3676,8 @@
     "internalId": 132,
     "name": "text_display",
     "displayName": "Text Display",
-    "width": 0,
-    "height": 0,
+    "width": 0.0,
+    "height": 0.0,
     "type": "other",
     "category": "UNKNOWN",
     "metadataKeys": [
@@ -3938,7 +3938,7 @@
       "age_locked",
       "unhappy_counter",
       "villager_data",
-      "villager_data_finalized"
+      "villager_finalized"
     ]
   },
   {
@@ -4354,7 +4354,7 @@
       "drowned_conversion",
       "converting",
       "villager_data",
-      "villager_data_finalized"
+      "villager_finalized"
     ]
   },
   {
