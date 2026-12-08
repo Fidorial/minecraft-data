@@ -629,7 +629,7 @@
                 "repair_cost": "varint",
                 "creative_slot_lock": "void",
                 "enchantment_glint_override": "bool",
-                "intangible_projectile": "void",
+                "intangible_projectile": "anonymousNbt",
                 "blocks_attacks": [
                   "container",
                   [
@@ -3554,119 +3554,130 @@
                 "1": "block",
                 "2": "block_marker",
                 "3": "bubble",
-                "4": "cloud",
-                "5": "copper_fire_flame",
-                "6": "crit",
-                "7": "damage_indicator",
-                "8": "dragon_breath",
-                "9": "dripping_lava",
-                "10": "falling_lava",
-                "11": "landing_lava",
-                "12": "dripping_water",
-                "13": "falling_water",
-                "14": "dust",
-                "15": "dust_color_transition",
-                "16": "effect",
-                "17": "elder_guardian",
-                "18": "enchanted_hit",
-                "19": "enchant",
-                "20": "end_rod",
-                "21": "entity_effect",
-                "22": "explosion_emitter",
-                "23": "explosion",
-                "24": "gust",
-                "25": "small_gust",
-                "26": "gust_emitter_large",
-                "27": "gust_emitter_small",
-                "28": "sonic_boom",
-                "29": "falling_dust",
-                "30": "firework",
-                "31": "fishing",
-                "32": "flame",
-                "33": "infested",
-                "34": "cherry_leaves",
-                "35": "pale_oak_leaves",
-                "36": "tinted_leaves",
-                "37": "sculk_soul",
-                "38": "sculk_charge",
-                "39": "sculk_charge_pop",
-                "40": "soul_fire_flame",
-                "41": "soul",
-                "42": "flash",
-                "43": "happy_villager",
-                "44": "composter",
-                "45": "heart",
-                "46": "instant_effect",
-                "47": "item",
-                "48": "vibration",
-                "49": "trail",
-                "50": "pause_mob_growth",
-                "51": "reset_mob_growth",
-                "52": "item_slime",
-                "53": "item_cobweb",
-                "54": "item_snowball",
-                "55": "large_smoke",
-                "56": "lava",
-                "57": "mycelium",
-                "58": "note",
-                "59": "poof",
-                "60": "portal",
-                "61": "rain",
-                "62": "smoke",
-                "63": "white_smoke",
-                "64": "sneeze",
-                "65": "spit",
-                "66": "squid_ink",
-                "67": "sweep_attack",
-                "68": "totem_of_undying",
-                "69": "underwater",
-                "70": "splash",
-                "71": "witch",
-                "72": "bubble_pop",
-                "73": "current_down",
-                "74": "bubble_column_up",
-                "75": "nautilus",
-                "76": "dolphin",
-                "77": "campfire_cosy_smoke",
-                "78": "campfire_signal_smoke",
-                "79": "dripping_honey",
-                "80": "falling_honey",
-                "81": "landing_honey",
-                "82": "falling_nectar",
-                "83": "falling_spore_blossom",
-                "84": "ash",
-                "85": "crimson_spore",
-                "86": "warped_spore",
-                "87": "spore_blossom_air",
-                "88": "dripping_obsidian_tear",
-                "89": "falling_obsidian_tear",
-                "90": "landing_obsidian_tear",
-                "91": "reverse_portal",
-                "92": "white_ash",
-                "93": "small_flame",
-                "94": "snowflake",
-                "95": "dripping_dripstone_lava",
-                "96": "falling_dripstone_lava",
-                "97": "dripping_dripstone_water",
-                "98": "falling_dripstone_water",
-                "99": "glow_squid_ink",
-                "100": "glow",
-                "101": "wax_on",
-                "102": "wax_off",
-                "103": "electric_spark",
-                "104": "scrape",
-                "105": "shriek",
-                "106": "egg_crack",
-                "107": "dust_plume",
-                "108": "trial_spawner_detected_player",
-                "109": "trial_spawner_detected_player_ominous",
-                "110": "vault_connection",
-                "111": "dust_pillar",
-                "112": "ominous_spawning",
-                "113": "raid_omen",
-                "114": "trial_omen",
-                "115": "block_crumble",
-                "116": "firefly"
+                "4": "sulfur_bubbles",
+                "5": "noxious_gas",
+                "6": "noxious_gas_cloud",
+                "7": "geyser",
+                "8": "geyser_base",
+                "9": "geyser_poof",
+                "10": "geyser_plume",
+                "11": "cloud",
+                "12": "copper_fire_flame",
+                "13": "crit",
+                "14": "damage_indicator",
+                "15": "dragon_breath",
+                "16": "dripping_lava",
+                "17": "falling_lava",
+                "18": "landing_lava",
+                "19": "dripping_water",
+                "20": "falling_water",
+                "21": "dust",
+                "22": "dust_color_transition",
+                "23": "effect",
+                "24": "elder_guardian",
+                "25": "enchanted_hit",
+                "26": "enchant",
+                "27": "end_rod",
+                "28": "entity_effect",
+                "29": "explosion_emitter",
+                "30": "explosion",
+                "31": "freezing",
+                "32": "gust",
+                "33": "small_gust",
+                "34": "gust_emitter_large",
+                "35": "gust_emitter_small",
+                "36": "sonic_boom",
+                "37": "falling_dust",
+                "38": "firework",
+                "39": "fishing",
+                "40": "flame",
+                "41": "infested",
+                "42": "cherry_leaves",
+                "43": "pale_oak_leaves",
+                "44": "red_poplar_leaves",
+                "45": "orange_poplar_leaves",
+                "46": "yellow_poplar_leaves",
+                "47": "tinted_leaves",
+                "48": "sculk_soul",
+                "49": "sculk_charge",
+                "50": "sculk_charge_pop",
+                "51": "soul_fire_flame",
+                "52": "soul",
+                "53": "flash",
+                "54": "happy_villager",
+                "55": "composter",
+                "56": "heart",
+                "57": "instant_effect",
+                "58": "item",
+                "59": "vibration",
+                "60": "trail",
+                "61": "pause_mob_growth",
+                "62": "reset_mob_growth",
+                "63": "item_slime",
+                "64": "item_cobweb",
+                "65": "large_smoke",
+                "66": "lava",
+                "67": "mycelium",
+                "68": "note",
+                "69": "poof",
+                "70": "portal",
+                "71": "rain",
+                "72": "smoke",
+                "73": "white_smoke",
+                "74": "sneeze",
+                "75": "spit",
+                "76": "squid_ink",
+                "77": "sweep_attack",
+                "78": "totem_of_undying",
+                "79": "underwater",
+                "80": "splash",
+                "81": "witch",
+                "82": "bubble_pop",
+                "83": "current_down",
+                "84": "bubble_column_up",
+                "85": "nautilus",
+                "86": "dolphin",
+                "87": "campfire_cosy_smoke",
+                "88": "campfire_signal_smoke",
+                "89": "dripping_honey",
+                "90": "falling_honey",
+                "91": "landing_honey",
+                "92": "falling_nectar",
+                "93": "falling_spore_blossom",
+                "94": "ash",
+                "95": "crimson_spore",
+                "96": "warped_spore",
+                "97": "spore_blossom_air",
+                "98": "dripping_obsidian_tear",
+                "99": "falling_obsidian_tear",
+                "100": "landing_obsidian_tear",
+                "101": "reverse_portal",
+                "102": "white_ash",
+                "103": "small_flame",
+                "104": "snowflake",
+                "105": "dripping_dripstone_lava",
+                "106": "falling_dripstone_lava",
+                "107": "dripping_dripstone_water",
+                "108": "falling_dripstone_water",
+                "109": "glow_squid_ink",
+                "110": "glow",
+                "111": "wax_on",
+                "112": "wax_off",
+                "113": "electric_spark",
+                "114": "scrape",
+                "115": "shriek",
+                "116": "egg_crack",
+                "117": "dust_plume",
+                "118": "trial_spawner_detection",
+                "119": "trial_spawner_detection_ominous",
+                "120": "vault_connection",
+                "121": "dust_pillar",
+                "122": "ominous_spawning",
+                "123": "raid_omen",
+                "124": "trial_omen",
+                "125": "block_crumble",
+                "126": "firefly",
+                "127": "sulfur_cube_goo"
               }
             }
           ]
@@ -3687,16 +3698,8 @@
                   "container",
                   [
                     {
-                      "name": "red",
-                      "type": "f32"
-                    },
-                    {
-                      "name": "green",
-                      "type": "f32"
-                    },
-                    {
-                      "name": "blue",
-                      "type": "f32"
+                      "name": "color",
+                      "type": "i32"
                     },
                     {
                       "name": "scale",
@@ -3708,37 +3711,21 @@
                   "container",
                   [
                     {
-                      "name": "fromRed",
-                      "type": "f32"
+                      "name": "fromColor",
+                      "type": "i32"
                     },
                     {
-                      "name": "fromGreen",
-                      "type": "f32"
-                    },
-                    {
-                      "name": "fromBlue",
-                      "type": "f32"
+                      "name": "toColor",
+                      "type": "i32"
                     },
                     {
                       "name": "scale",
-                      "type": "f32"
-                    },
-                    {
-                      "name": "toRed",
-                      "type": "f32"
-                    },
-                    {
-                      "name": "toGreen",
-                      "type": "f32"
-                    },
-                    {
-                      "name": "toBlue",
                       "type": "f32"
                     }
                   ]
                 ],
                 "entity_effect": "i32",
-                "item": "Slot",
+                "item": "ItemStackTemplate",
                 "sculk_charge": "f32",
                 "shriek": "varint",
                 "vibration": [
@@ -3797,7 +3784,11 @@
                     },
                     {
                       "name": "color",
-                      "type": "u8"
+                      "type": "i32"
+                    },
+                    {
+                      "name": "duration",
+                      "type": "varint"
                     }
                   ]
                 ],
@@ -3838,7 +3829,69 @@
                     }
                   ]
                 ],
-                "flash": "i32"
+                "flash": "i32",
+                "geyser": [
+                  "container",
+                  [
+                    {
+                      "name": "waterBlocks",
+                      "type": "i32"
+                    }
+                  ]
+                ],
+                "geyser_plume": [
+                  "container",
+                  [
+                    {
+                      "name": "waterBlocks",
+                      "type": "i32"
+                    }
+                  ]
+                ],
+                "geyser_base": [
+                  "container",
+                  [
+                    {
+                      "name": "waterBlocks",
+                      "type": "i32"
+                    },
+                    {
+                      "name": "burstImpulseBase",
+                      "type": "f32"
+                    }
+                  ]
+                ],
+                "geyser_poof": [
+                  "container",
+                  [
+                    {
+                      "name": "waterBlocks",
+                      "type": "i32"
+                    },
+                    {
+                      "name": "burstImpulseBase",
+                      "type": "f32"
+                    }
+                  ]
+                ],
+                "current_down": [
+                  "container",
+                  [
+                    {
+                      "name": "radius",
+                      "type": "f32"
+                    }
+                  ]
+                ],
+                "bubble_column_up": [
+                  "container",
+                  [
+                    {
+                      "name": "popChance",
+                      "type": "f32"
+                    }
+                  ]
+                ]
               }
             }
           ]
@@ -6216,7 +6269,7 @@
                       ]
                     ],
                     "item": "varint",
-                    "item_stack": "Slot",
+                    "item_stack": "ItemStackTemplate",
                     "tag": "string",
                     "dyed_slot_demo": [
                       "container",
@@ -9993,12 +10046,28 @@
               "type": "f64"
             },
             {
+              "name": "dx",
+              "type": "f64"
+            },
+            {
+              "name": "dy",
+              "type": "f64"
+            },
+            {
+              "name": "dz",
+              "type": "f64"
+            },
+            {
               "name": "yaw",
-              "type": "i8"
+              "type": "f32"
             },
             {
               "name": "pitch",
-              "type": "i8"
+              "type": "f32"
+            },
+            {
+              "name": "flags",
+              "type": "PositionUpdateRelatives"
             },
             {
               "name": "onGround",
@@ -12204,7 +12273,16 @@
           [
             {
               "name": "hand",
-              "type": "varint"
+              "type": [
+                "mapper",
+                {
+                  "type": "varint",
+                  "mappings": {
+                    "0": "main_hand",
+                    "1": "off_hand"
+                  }
+                }
+              ]
             },
             {
               "name": "sequence",
