@@ -231,7 +231,7 @@ writeJSON(dataPathsPath, dataPaths)
 const readmePath = join(root, 'README.md')
 let readme = fs.readFileSync(readmePath, 'utf-8')
 const marker = '<!--NEXT PC-->'
-if (!new RegExp(`, ${escapeRx(VERSION)}(?![\\w.-])`).test(readme)) {
+if (!new RegExp(`(?:, |\\()${escapeRx(VERSION)}(?![\\w.-]| \\()`).test(readme)) {
   const eol = readme.includes('\r\n') ? '\r\n' : '\n'
   readme = readme.replace(eol + marker, `, ${VERSION}${eol}${marker}`)
   fs.writeFileSync(readmePath, readme, 'utf-8')
