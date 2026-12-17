@@ -1,4 +1,4 @@
-!version: 26.4
+!version: 26.4.1
 !StartDocs: true
 
 ^types:
@@ -3949,7 +3949,10 @@
       slot: i16
       item: UntrustedSlot
    packet_set_game_rule:
-      entries: GameRule[]varint
+      # 26.4.1: the rule is sent by its id in the game_rule registry, its value is at most 64 characters
+      entries: []varint
+                  gameRule: varint
+                  value: string
    packet_set_jigsaw_block:
       location: position
       name: string
